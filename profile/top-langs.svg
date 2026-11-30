@@ -140,7 +140,7 @@
           y="0"
           width="158.81"
           height="8"
-          fill="#DA5B0B"
+          fill="#3572A5"
         />
       
         <rect
@@ -187,9 +187,9 @@
     <g transform="translate(0, 25)">
       <g transform="translate(0, 0)"><g transform="translate(0, 0)">
     <g class="stagger" style="animation-delay: 450ms">
-      <circle cx="5" cy="6" r="5" fill="#DA5B0B" />
+      <circle cx="5" cy="6" r="5" fill="#3572A5" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Jupyter Notebook 58.82%
+        Python 58.82%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
